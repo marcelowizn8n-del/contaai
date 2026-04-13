@@ -1,0 +1,94 @@
+{
+  "theme": "light",
+  "archetype": "6_Vibrant_Play",
+  "colors": {
+    "primary": "#7C3AED",
+    "primary_dark": "#5B21B6",
+    "secondary": "#FBBF24",
+    "secondary_dark": "#D97706",
+    "support": "#3B82F6",
+    "background": "#FAFAFA",
+    "card_bg": "#EDE9FE",
+    "text_main": "#1F2937",
+    "text_muted": "#4B5563"
+  },
+  "typography": {
+    "font_family": "Nunito",
+    "h1": "text-3xl md:text-4xl font-black tracking-tight text-[#1F2937]",
+    "h2": "text-2xl md:text-3xl font-bold tracking-tight text-[#7C3AED]",
+    "body": "text-lg md:text-xl font-medium leading-relaxed text-[#4B5563]",
+    "button": "text-xl font-black uppercase tracking-wider",
+    "input": "text-xl md:text-2xl font-bold leading-relaxed text-[#1F2937]"
+  },
+  "spacing_and_layout": {
+    "container": "w-full max-w-md mx-auto h-[100dvh] flex flex-col bg-[#FAFAFA] overflow-hidden shadow-2xl relative",
+    "padding": "p-6",
+    "gap": "gap-6",
+    "card_padding": "p-4",
+    "touch_targets": "min-h-[56px] min-w-[56px]"
+  },
+  "components": {
+    "button_primary": "bg-[#7C3AED] text-white rounded-full min-h-[64px] px-8 flex items-center justify-center shadow-[0_6px_0_#5B21B6] active:shadow-none active:translate-y-[6px] transition-all disabled:opacity-50 disabled:active:translate-y-0 disabled:active:shadow-[0_6px_0_#5B21B6]",
+    "button_secondary": "bg-[#FBBF24] text-white rounded-full min-h-[56px] px-6 flex items-center justify-center shadow-[0_4px_0_#D97706] active:shadow-none active:translate-y-[4px] transition-all",
+    "card": "bg-[#EDE9FE] rounded-3xl border-4 border-transparent overflow-hidden shadow-sm transition-transform active:scale-95 flex-shrink-0 cursor-pointer",
+    "card_selected": "border-[#FBBF24] scale-[1.02] shadow-xl shadow-[#FBBF24]/30 ring-4 ring-[#FBBF24]/20",
+    "text_input": "w-full bg-white rounded-3xl border-4 border-[#EDE9FE] p-6 text-xl min-h-[160px] focus:outline-none focus:border-[#7C3AED] focus:ring-4 focus:ring-[#7C3AED]/20 transition-all placeholder:text-[#4B5563]/40",
+    "transition_pill": "bg-[#3B82F6]/10 border-2 border-[#3B82F6]/20 text-[#3B82F6] font-bold rounded-full px-5 py-3 text-lg active:scale-95 active:bg-[#3B82F6]/20 transition-all flex-shrink-0 cursor-pointer",
+    "progress_dot": "w-4 h-4 rounded-full transition-all",
+    "progress_dot_active": "w-8 bg-[#7C3AED]",
+    "progress_dot_inactive": "bg-[#EDE9FE]"
+  },
+  "screens": {
+    "home_gallery": {
+      "layout": "Vertical scroll layout. Top section: Title and subtitle. Middle: 'Personagem' with horizontal scroll snapping cards. Lower: 'Cenário' with horizontal scroll snapping cards. Bottom: Fixed or sticky bottom bar with 'Começar' primary button.",
+      "testid": "home-screen"
+    },
+    "builder_act": {
+      "layout": "Split layout. Top 35%: Image (Scenery/Character/Composite) filling width, rounded at bottom corners. Bottom 65%: Form area with white background, top-rounded-3xl. Contains Progress Dots, Section Title (e.g., '1. O Começo'), horizontally scrollable transition words, large textarea, and 'Próximo' button at bottom.",
+      "testid": "builder-act-screen"
+    },
+    "book_preview": {
+      "layout": "Centered presentation. 80vh container acting as a 'Book'. The book page has a white background, rounded-3xl, shadow-2xl. Image taking top 45%, text taking bottom 55%. Swipeable or prev/next buttons. 'Nova História' button at bottom of screen.",
+      "testid": "preview-screen"
+    }
+  },
+  "motion": {
+    "page_transition": "Framer motion x-axis slide (like physical pages turning).",
+    "button_press": "Tactile squish (scale-y and translate-y to simulate pressing a physical plastic toy button).",
+    "card_select": "Bounce scale using spring physics."
+  },
+  "image_urls": {
+    "character_astronaut": {
+      "url": "https://images.unsplash.com/photo-1695088560164-84c9c42bbadd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwxfHxjdXRlJTIwYXN0cm9uYXV0JTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc3NjExNjY0Mnww&ixlib=rb-4.1.0&q=85",
+      "description": "Cute cartoon astronaut"
+    },
+    "character_dog": {
+      "url": "https://images.unsplash.com/photo-1769490314520-9adb1f4912a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxjdXRlJTIwZG9nJTIwaWxsdXN0cmF0aW9ufGVufDB8fHx8MTc3NjExNjY0Mnww&ixlib=rb-4.1.0&q=85",
+      "description": "Cute dog illustration"
+    },
+    "scenery_forest": {
+      "url": "https://images.unsplash.com/photo-1655532391070-ef6c6e922e39?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxtYWdpY2FsJTIwZm9yZXN0JTIwY2FydG9vbnxlbnwwfHx8fDE3NzYxMTY2NDJ8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Magical forest background"
+    },
+    "scenery_treehouse": {
+      "url": "https://images.unsplash.com/photo-1768933282601-588350072749?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHx0cmVlaG91c2UlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzc2MTE2NjQyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Treehouse illustration"
+    },
+    "book_cover": {
+      "url": "https://images.unsplash.com/photo-1761300286756-dd0319b46f3f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxtYWdpYyUyMHNwYXJrbGUlMjBiYWNrZ3JvdW5kJTIwY29sb3JmdWx8ZW58MHx8fHwxNzc2MTE2NjMwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Colorful sparkle background"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install and use Nunito font (@fontsource/nunito or standard google fonts import).",
+    "All buttons must use the tactile 3D CSS effects (shadow offset) exactly as described to appeal to children.",
+    "Force mobile layout wrapper (`max-w-md mx-auto min-h-screen relative overflow-hidden bg-gray-100`) to frame the app inside desktop browsers properly.",
+    "Implement horizontal scrolling for character/scenery selection using `overflow-x-auto snap-x snap-mandatory flex gap-4 pb-4` and hide scrollbars.",
+    "Ensure all text inputs use a minimum of 20px font size to be child-friendly.",
+    "For the book preview, implement Framer Motion `AnimatePresence` to create a swipeable card stack or just elegant fade/slide between pages.",
+    "Include `data-testid` attributes on all interactive elements (e.g., `data-testid=\"select-character-btn\"`).",
+    "Use Lucide-React for child-friendly icons (Play, ArrowRight, Star, Image, Undo).",
+    "Keep text elements strictly in Portuguese (PT-BR) as requested.",
+    "Ensure input states provide immediate visual feedback (border color change, ring shadow) upon typing or adding transition words."
+  ]
+}
